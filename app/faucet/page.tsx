@@ -2,7 +2,7 @@
 import { useState } from "react";
 import AppShell from "@/components/layout/AppShell";
 import { mockFaucetStatus, mockFaucetHistory } from "@/data/mockData";
-import { Wallet, Droplets, CheckCircle2, Clock, XCircle, ExternalLink } from "lucide-react";
+import { Wallet, Droplets, CheckCircle2, ExternalLink } from "lucide-react";
 
 export default function FaucetPage() {
   const [connected, setConnected] = useState(false);
