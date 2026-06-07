@@ -56,7 +56,7 @@ export const mockFaucetHistory: FaucetRequest[] = [
 export const mockResources: ResourceLink[] = [
   { id: "shelby-website", title: "Shelby Website", description: "The official Shelby Protocol homepage", url: "https://shelby.xyz", category: "official", icon: "Globe", isExternal: true, badge: "Official" },
   { id: "shelby-docs", title: "Shelby Docs", description: "Full protocol documentation and SDK guides", url: "https://docs.shelby.xyz", category: "docs", icon: "BookOpen", isExternal: true, badge: "Docs" },
-  { id: "shelby-twitter", title: "Shelby on X", description: "Follow Shelby for the latest updates", url: "https://x.com/shelbyprotocol", category: "social", icon: "Twitter", isExternal: true },
+  { id: "shelby-twitter", title: "Shelby on X", description: "Follow Shelby for the latest updates", url: "https://x.com/shelbyprotocol", category: "social", icon: "X", isExternal: true },
   { id: "shelby-github", title: "GitHub", description: "Open-source example apps built on Shelby", url: "https://github.com/shelby", category: "tools", icon: "Github", isExternal: true },
   { id: "shelby-sdk", title: "TypeScript SDK", description: "Install @shelby-protocol/sdk", url: "https://docs.shelby.xyz/sdks/typescript", category: "docs", icon: "Code2", isExternal: true },
 ];

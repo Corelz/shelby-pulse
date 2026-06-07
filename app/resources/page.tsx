@@ -1,8 +1,8 @@
 import AppShell from "@/components/layout/AppShell";
 import { mockResources } from "@/data/mockData";
-import { Globe, BookOpen, Twitter, Github, Code2, Search, Rocket, ExternalLink } from "lucide-react";
+import { Globe, BookOpen, XIcon, Github, Code2, Search, Rocket, ExternalLink } from "lucide-react";
 
-const iconMap: Record<string, any> = { Globe, BookOpen, Twitter, Github, Code2, Search, Rocket };
+const iconMap: Record<string, any> = { Globe, BookOpen, XIcon, Github, Code2, Search, Rocket };
 
 export default function ResourcesPage() {
   return (
